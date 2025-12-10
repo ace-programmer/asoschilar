@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Submit</title>
+    <link rel="stylesheet" href="./css/submit.css" />
+  </head>
+  <body>
+    <div class="modal" id="modal">
+      <div class="modal__card">
+        <div class="modal__img">
+          <img src="./img/modal/Vector.svg" alt="" />
+        </div>
+        <div class="modal__title">
+          Konsultatsiyaga muvaffaqiyatli yozildingiz!
+        </div>
+        <p class="modal__subtitle">
+          Operatorlar 24 soat ichida siz bilan bog’lanishadi.
+        </p>
+        <a href="./index.html" class="main__link">Bosh sahifaga qaytish</a>
+      </div>
+    </div>
+    <header class="header">
+      <nav class="nav">
+        <div class="nav__container container">
+          <a href="#" class="nav__logo">
+            <img src="./img/header/Logo.svg" alt="logo" />
+          </a>
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="#" class="nav__link">Xizmatlar</a>
+            </li>
+            <li class="nav__item">
+              <a href="#" class="nav__link">Biz haqimizda</a>
+            </li>
+            <li class="nav__item">
+              <a href="#" class="nav__link">Natijalar</a>
+            </li>
+          </ul>
+          <a href="#" class="main__link">Konsultatsiyaga yozilish</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="contact">
+        <div class="container contact__container">
+          <div class="contact__header">
+            <div class="badge contact__badge">
+              <img src="img/contact/call.svg" alt="call icon" />
+              Biz bilan bog’laning
+            </div>
+            <h2 class="title contact__title">
+              Konsultatsiyaga yoziling va biznesingizni tizimlashtiring
+            </h2>
+          </div>
+          <form action="https://echo.htmlacademy.ru " method="post" id="form">
+            <label for="name">Ism</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="To'liq ismingiz"
+              required
+            />
+
+            <label for="tell">Telefon raqam</label>
+            <input
+              type="number"
+              id="tell"
+              name="tell"
+              placeholder="+998 __ ___ __ __"
+              required
+            />
+
+            <label for="company">Kompaniyangiz</label>
+            <input
+              type="text"
+              id="company"
+              name="company"
+              placeholder="Kompaniya nomi"
+            />
+
+            <button type="submit" class="main__link" id="btn">
+              Konsultatsiyaga yozilish
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container footer__container">
+        <div class="footer__left">
+          <div class="footer__logo">
+            <img src="./img/footer/footer__logo.svg" alt="" />
+          </div>
+          <p class="footer__left-description">
+            ©2025 Barcha huquqlar himoyalangan.
+          </p>
+        </div>
+        <div class="footer__rigth">
+          <ul class="footer__links">
+            <li class="footer__links-title">Linklar</li>
+            <li class="footer__links-subtitle">
+              <a href="#">Biz haqimizda</a>
+            </li>
+            <li class="footer__links-subtitle"><a href="#">Xizmatlar</a></li>
+            <li class="footer__links-subtitle">
+              <a href="#">Konsultatsiya</a>
+            </li>
+          </ul>
+          <ul class="footer__contact">
+            <li class="footer__contact-title">Bog’lanish</li>
+            <li class="footer__contact-subtitle">
+              <a href="#"
+                ><img src="./img/footer/call-calling.svg" alt="" />+998 99 842
+                79 79</a
+              >
+            </li>
+            <li class="footer__contact-subtitle">
+              <a href="#"
+                ><img src="./img/footer/sms.svg" alt="" />info@asoschilar.uz</a
+              >
+            </li>
+            <li class="footer__contact-subtitle">
+              <a href="#"
+                ><img src="./img/footer/send-2.svg" alt="" />@asoschilar_bot</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+  <script src="./js/app.js"></script>
+</html>
